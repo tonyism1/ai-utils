@@ -1,0 +1,53 @@
+{
+  "name": "ai-utils",
+  "version": "1.0.0",
+  "description": "A comprehensive Node.js wrapper for OpenRouter API with support for text, images, videos, streaming, and conversation management",
+  "main": "index.js",
+  "scripts": {
+    "test": "node example.js",
+    "example": "node example.js",
+    "start": "node example.js"
+  },
+  "keywords": [
+    "openrouter",
+    "ai",
+    "llm",
+    "api",
+    "wrapper",
+    "claude",
+    "gpt",
+    "chatgpt",
+    "anthropic",
+    "conversation",
+    "chat",
+    "streaming",
+    "image",
+    "video",
+    "multimodal"
+  ],
+  "author": "AI Utils Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ai-utils/ai-utils.git"
+  },
+  "homepage": "https://github.com/ai-utils/ai-utils#readme",
+  "bugs": {
+    "url": "https://github.com/ai-utils/ai-utils/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "example.js",
+    "README.md"
+  ],
+  "dependencies": {
+    "axios": "^1.11.0",
+    "form-data": "^4.0.4",
+    "mime-types": "^3.0.1"
+  },
+  "devDependencies": {},
+  "peerDependencies": {}
+}
